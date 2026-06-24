@@ -1,0 +1,9 @@
+POST http://localhost:3000/api/visitantes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c3VhcmlvSWQiOjcsInJvbCI6ImFkbWluIiwiaWF0IjoxNzgyMTk4OTM0LCJleHAiOjE3ODIyMjc3MzR9.UzD5NvZ6mBK4LciGQCfj29DF3F0gcX94jr5LV50PIIg
+
+{
+  "nombre": "Victor",
+  "motivo": "Trabajo",
+  "telefono": "987654321"
+}
